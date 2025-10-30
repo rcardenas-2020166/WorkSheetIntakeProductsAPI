@@ -44,12 +44,14 @@ public class UIConstants {
     public static final int MIN_FRAME_HEIGHT = 600;
     
     // Mensajes
-    public static final String APP_TITLE = "Sistema de Gestión de Productos - UMG Oracle DB";
+    public static final String APP_TITLE = "Sistema de Gestión de Productos y Proveedores - UMG Oracle DB";
     public static final String SUCCESS_MESSAGE = "Operación realizada exitosamente";
     public static final String ERROR_MESSAGE = "Ha ocurrido un error";
     public static final String VALIDATION_ERROR = "Por favor, complete todos los campos correctamente";
     public static final String DELETE_CONFIRMATION = "¿Está seguro de que desea eliminar este producto?";
+    public static final String DELETE_PROVIDER_CONFIRMATION = "¿Está seguro de que desea eliminar este proveedor?";
     public static final String DUPLICATE_ID = "Ya existe un producto con este ID";
+    public static final String DUPLICATE_NIT = "Ya existe un proveedor con este NIT";
     public static final String CONNECTION_ERROR = "Error de conexión a la base de datos";
     
     // Textos de botones
@@ -68,18 +70,25 @@ public class UIConstants {
     public static final String SEARCH_LABEL = "Buscar Producto:";
     public static final String PRODUCTS_TABLE_LABEL = "Lista de Productos";
     
+    // Textos para proveedores
+    public static final String NIT_LABEL = "NIT del Proveedor:";
+    public static final String PROVIDER_NAME_LABEL = "Nombre del Proveedor:";
+    public static final String SEARCH_PROVIDER_LABEL = "Buscar Proveedor:";
+    public static final String PROVIDERS_TABLE_LABEL = "Lista de Proveedores";
+    public static final String PROVIDER_FORM_TITLE = "Gestión de Proveedores";
+    
     // Placeholders
     public static final String ID_PLACEHOLDER = "Ingrese el ID del producto";
     public static final String NAME_PLACEHOLDER = "Ingrese el nombre del producto";
     public static final String PRICE_PLACEHOLDER = "Ingrese el precio";
     public static final String SEARCH_PLACEHOLDER = "Buscar por ID o nombre...";
     
+    // Placeholders para proveedores
+    public static final String NIT_PLACEHOLDER = "Ingrese el NIT del proveedor";
+    public static final String PROVIDER_NAME_PLACEHOLDER = "Ingrese el nombre del proveedor";
+    public static final String SEARCH_PROVIDER_PLACEHOLDER = "Buscar por NIT o nombre...";
+    
     // Estados
     public static final String ACTIVE_STATUS = "Activo";
     public static final String INACTIVE_STATUS = "Inactivo";
-    
-    // Configuración de base de datos
-    public static final String DB_URL = "jdbc:oracle:thin:@//localhost:1521/XEPDB1";
-    public static final String DB_USER = "umg";
-    public static final String DB_PASSWORD = "umg123";
 }
